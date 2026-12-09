@@ -1,0 +1,16 @@
+# Lint - checks syntax, code, spellings, indentations etc
+# Goal - whenever someone changes the python code - Linter will do the checks written above.
+
+name: auto linter
+on: 
+  push:
+    paths: "*.py"
+
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout/ Clone the code
+        # This step will automatically clone the code of the current branch into the runner
+        uses: actions/checkout@v7
