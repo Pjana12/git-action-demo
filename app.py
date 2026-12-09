@@ -1,5 +1,5 @@
 # This code is from https://github.com/LondheShubham153/flask-app-ecs/blob/main/app.py
-# Adding another comment but not changing any syntax for failure
+# Adding another comment but not changing any syntax for failurez
 from flask import Flask, render_template
 app = Flask(__name__)
 
